@@ -1,0 +1,301 @@
+QA Automation Profile interview question (Deloitte)
+
+Technical 1
+1. Common question( Intro+ project + framework architecture)
+2. Data selection in Calendar, Excel iteration then send values to text box.
+3. What are Idempotent methods? How is it relevant in RESTful web
+services domain?
+4. Based on what factors, you can decide which type of web services you
+need to use — SOAP or REST?
+5. What is Payload in terms of RESTful web services?
+6. importance of API documentation in API automation testing?
+7. Have you integrated automation testing into CI/CD pipelines before?
+8. Explain PSVM, SYSOUT?
+9. Jenkins and GIT
+10. Basic selenium question and sql?
+
+Technical 2
+1. Common question(Intro)
+2. Java(Collection Questions only)
+3. Java Programming (Sort array in reverse order)
+4. How do you handle maintenance and updates of automated test scripts?
+5. Does finally {} block always run?
+6. Automate one page (Login-Add to cart Assert-logout-Reporting).
+
+Managerial Round
+1. In manual testing, it takes 10 minutes, whereas in automation, it takes
+10 minutes to check a functionality, so what would be your preference? and
+Why?
+2. how comfortable are you with programming languages other than Java
+Selenium?
+3. How do we identify what can be automated?
+4. Can you discuss a challenging automation project you’ve worked on and
+how you overcame obstacles?
+5. How do you stay updated with the latest trends and best practices in
+automation testing?
+6. Normal discussion about previous work? What you like the most?
+
+
+**********************************************
+Round 1 : (Technical)
+👉 : Explain about your project , how long is your sprint ?
+👉 : Have you created a framework from scratch ? What are challenges you have faced while working with framework ?
+👉 : Difference between StringBuffer and StringBuilder
+👉 : Program to remove duplicate elements from an arraylist.
+👉 : Where have you used Inheritance in your framework ?
+👉 : How would you handle authentication popup using selenium ?
+👉 : How many testcases you have automated in a single sprint.
+👉 : Difference between RequestSpecification , ResponseSpecification in REST Assured write code & explain it
+👉 : Difference between 500 vs 503 API Status code
+Round 2 (Technical)
+👉 : Given a string , remove all the duplicate elements from a string
+👉 : Write code to fetch the username, password from properties file
+👉 : What is use of GroupBy in SQL. 
+👉 : Suppose you logged a bug , developer says it's not a bug how would you convince developer that it's a bug.
+👉 : Suppose a JS alert is coming on a webpage ,it appears randomly when you click some random button (you cannot predict when it will come) ,then how would you make sure that alert is accepted automatically by selenium.
+👉 : What is Stale Element exception.
+👉 : Have you tested GRAPHQL API. Explain how you did it ?
+👉 : How many string objects will be created : String s1 = new String("JAVA");
+👉 : Difference between finally and finalize in Java 
+👉 : Use of protected access modifier ?
+👉 : How would you achieve thread safety in your framework. When running tests in parallel.
+Round 3 : (Managerial) 
+👉Again he asked few technical questions on Selenium, API
+
+
+*************************
+
+What is the difference between severity and priority?
+What is the software testing life cycle (STLC)?
+What are the different levels of testing?
+How do you decide what to test when requirements are unclear or missing?
+What would you do if a developer says a reported bug is not valid?
+What is a test case and what are its key components?
+What is the difference between test case and test scenario?
+What is exploratory testing?
+How do you ensure complete test coverage?
+What is a traceability matrix?
+What is regression testing and when do you perform it?
+What is the difference between sanity and smoke testing?
+What is negative testing? Can you give an example?
+How do you prioritize test cases in a tight deadline?
+What are the common challenges you face in manual testing?
+How do you test an application without any documentation?
+What is the defect life cycle?
+What is ad-hoc testing and when do you perform it?
+What steps do you follow when a bug is not reproducible?
+Can you write test scenarios for an ATM or elevator?
+How do you report and track bugs in JIRA or any bug tracking tool?
+What is boundary value analysis and equivalence partitioning?
+What is UAT and who performs it?
+How do you handle missed test cases found after release?
+How do you test an API manually?
+
+
+**********************
+
+𝗠𝗼𝘀𝘁 𝗰𝗼𝗺𝗽𝗮𝗻𝗶𝗲𝘀 𝗮𝘀𝗸 𝘁𝗵𝗲𝘀𝗲 𝘀𝗮𝗺𝗲 𝟵𝟬% 𝗼𝗳 𝗦𝗲𝗹𝗲𝗻𝗶𝘂𝗺 𝗳𝗼𝗹𝗹𝗼𝘄𝗶𝗻𝗴 𝗶𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗾𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀, 
+ 
+ 𝗦𝗲𝗹𝗲𝗻𝗶𝘂𝗺 𝗪𝗲𝗯𝗗𝗿𝗶𝘃𝗲𝗿 𝗕𝗮𝘀𝗶𝗰 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 
+ ✅1. What is Selenium?
+ ✅2. Difference between Selenium 3 and Selenium 4?
+ ✅3. What are the different types of locators in Selenium?
+ ✅4. Difference between `findElement()` and `findElements()`?
+ ✅5. How do you handle dropdowns in Selenium?
+ ✅6. How to handle multiple windows in Selenium?
+ ✅7. What is the difference between `get()` and `navigate().to()`?
+ ✅8. How do you handle alerts and pop-ups?
+ ✅9. How do you handle frames and iframes?
+ ✅10. What is the difference between `driver.quit()` and
+ `driver.close()`?
+ 
+ 𝗦𝗲𝗹𝗲𝗻𝗶𝘂𝗺 𝗪𝗲𝗯𝗗𝗿𝗶𝘃𝗲𝗿 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 
+ ✅11. What are the different types of waits in Selenium?
+ ✅12. Implicit vs Explicit Wait - What's the difference?
+ ✅13. What is Fluent Wait, and when do you use it?
+ ✅14. How do you handle 'StaleElement ReferenceException'?
+ ✅15. What is JavaScriptExecutor? How do you use it?
+ ✅16. How do you scroll a webpage using Selenium?
+ ✅17. How do you take a screenshot in Selenium?
+ ✅18. How do you handle file uploads in Selenium?
+ ✅19. How do you validate broken links in Selenium?
+ ✅20. How do you capture network logs in Selenium?
+ 
+ 𝗦𝗲𝗹𝗲𝗻𝗶𝘂𝗺 𝗙𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 𝗳𝗼𝗿 𝗕𝗲𝘀𝘁 𝗣𝗿𝗮𝗰𝘁𝗶𝗰𝗲𝘀 
+ ✅21. What is the Page Object Model (POM)?
+ ✅22. What is Page Factory? How is it different from POM?
+ ✅23. What is the difference between `@FindBy' and
+ driver.findElement()`?
+ ✅24. What are Selenium Grid and its advantages?
+ ✅25. How do you handle dynamic elements in Selenium?
+ ✅26. What is the role of `Desired capabilities in Selenium?
+ ✅27. What are the different types of Assertions used in
+ Selenium?
+ ✅28. What are the limitations of Selenium WebDriver?
+ ✅29. How do you integrate Selenium with TestNG 
+ ✅30. What are TestNG Listeners, and how do you implement them?
+ 
+ 𝗦𝗲𝗹𝗲𝗻𝗶𝘂𝗺 𝗘𝘅𝗲𝗰𝘂𝘁𝗶𝗼𝗻 & 𝗗𝗲𝗯𝘂𝗴𝗴𝗶𝗻𝗴 𝗾𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 
+ ✅31. How do you run Selenium tests in headless mode?
+ ✅32. How do you handle authentication pop-ups in Selenium?
+ ✅33. How to execute parallel tests in Selenium?
+ ✅34. How do you handle CAPTCHA in Selenium?
+ ✅35. What are the different ways to maximize a browser window in Selenium?TestNG?
+
+
+*******************************
+#Accenture SDET Interview Questions
+
+1 How do you prioritize test cases
+2 Can you write a sample code to find duplicates in an array 
+3 Explain the difference between an interface and an abstract class in Java
+4 How do you perform cross browser testing 
+5 Describe a situation where you have to use hashtag#exploratory testing
+6 What is automation testing and why it is important 
+7 How do you handle incomplete or ambiguous requirements 
+8 Can you explain regression testing and why it is important 
+9 What are some challenges you have faced in your projects and how did you overcome them
+10 What is your experience with Selenium and TestNG
+11 What is the difference between hashtag#functional and hashtag#non-functional testing
+12 What are the different types of testing you have performed
+13 How do you ensure test coverage 
+14 How do you ensure the quality of software applications
+15 What is the use of @BeforeTest annotation in hashtag#TestNG
+16 Explain your difference with version control tools like hashtag#Git
+17 Can you explain the Software Testing Lifecycle(STLC) 
+18 What is functional testing 
+19 What is the purpose of traceability matrix 
+20 What is compatibility Testing
+21 What is the difference between verification and validation
+22 Explain your current project and your role in it 
+23 How do you update your technical knowledge
+24 Which automations tools have you used and what are their advantages
+25 How do you handle dependency test cases in TestNG
+
+***********************
+Postman Interview Questions for QA
+
+hashtag#BasicQuestions
+
+1. What is Postman, and why is it used in API testing?
+2. How do you send a GET request in Postman?
+3. What are the different HTTP methods supported by Postman?
+4. How do you add query parameters in Postman?
+5. What is the difference between Params and Body in Postman?
+6. How do you import and export collections in Postman?
+7. What are workspaces in Postman?
+
+hashtag#IntermediateQuestions
+
+8. What is the purpose of Collections in Postman?
+9. How do you send a POST request with a JSON payload in Postman?
+10. How do you pass headers in Postman?
+11. What are Environments in Postman? How do you use them?
+12. What are Global, Environment, and Collection variables in Postman?
+13. How do you use test scripts in Postman?
+14. What is the difference between Pre-request Scripts and Tests in Postman?
+15. What is the Collection Runner in Postman?
+
+hashtag#AdvancedQuestions
+
+16. What authentication methods are supported by Postman?
+17. How do you handle OAuth authentication in Postman?
+18. How do you automate API testing using Postman?
+19. What is Newman, and how do you use it?
+20. How do you validate JSON responses in Postman?
+21. What is the purpose of the Tests tab in Postman?
+22. How do you check response status codes in Postman tests?
+23. How do you chain requests in Postman using variables?
+24. How do you handle dynamic values in API testing with Postman?
+25. What is a Mock Server in Postman, and how do you use it?
+
+hashtag#ExpertLevelQuestions
+
+26. How do you integrate Postman with CI/CD pipelines?
+27. What are Postman Monitors, and how do they work?
+28. How do you generate API documentation in Postman?
+29. How do you use Postman to test SOAP APIs?
+30. How do you handle error responses in Postman tests?
+31. How do you debug API requests in Postman?
+32. What are scripts in Postman, and how can they be used to enhance API testing?
+33. How do you test GraphQL APIs in Postman?
+34. How do you handle file uploads in Postman?
+35. What are the advantages of using Postman over other API testing tools?
+
+****************
+Valuelabs Interview Questions : SDET 4.5 to 6 years 
+
+Duration decided: 30 minutes
+
+Actual Interview: 48 minutes.
+
+1. Please introduce yourself.
+2. Please explain your Automation Framework, all the components.
+3. What is a Page Object Model?
+4. How do you run your test cases in parallel in Cucumber?
+5. Explain the contents of the Runner File in Cucumber?
+6. What is a Singleton Design Pattern?
+7. What are the advantages and disadvantages of the Page Object Model?
+8. What is Selenium Grid?
+9. Explain the WebDriver create statement line?
+11. Explain the Maven Lifecycle?
+12. How do you run the failed test cases?
+13. How do you generate Reports in Selenium?
+14. How do you customise reports after your test execution?
+15. What kind of waits are there in Selenium?
+16. Write the Code Snippet for Explicit Wait?
+17. Write the Code Snippet for Drag and Drop in Selenium?
+18. How do you switch to different Windows in Selenium?
+19. Why do we use SET in Window Handles?
+20. Write the Code for taking screenshot in Selenium?
+21. What is the difference between Scenario and Scenario Outline in Cucumber?
+22. How do you pass data to your Selenium Scripts?
+23. How do you decide the priorities of your Test Cases?
+24. If you want to execute one test case again and again how do you do that?
+25. What are the different annotations used in TestNG?
+26. Write the hierarchy of annotations in TestNG?
+27. What is the defect life cycle?
+28. What is the difference between Agile and Waterfall Model?
+29. What is the difference between 201 and 204 Status Code?
+30. What is the difference between 401 and 403 Status Code?
+31. What are the components of an API Request?
+32. What is the difference between Query Parameters and Path Parameters?
+33. How do you resolve Conflicts in Git?
+34. What is the difference between git pull and git patch?
+35. Explain the use of Jenkins in the Automation Framework?
+
+
+****************
+𝗔𝗺𝗮𝘇𝗼𝗻 𝗠𝗮𝗻𝘂𝗮𝗹 𝗧𝗲𝘀𝘁𝗶𝗻𝗴 𝗜𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 
+
+𝗜𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 :
+
+1. What is STLC (Software Testing Life Cycle)? Provide an overview of its key phases and the purpose of each.
+2. How does Regression Testing differ from Retesting?
+3. What are the essential fields to be filled when logging a new defect?
+4. Explain the concepts of Bug Severity and Priority.
+5. What activities are involved in the Maintenance phase of the SDLC?
+6. Write three negative test cases for a mobile messaging application.
+7. What are the Entry and Exit Criteria in a Test Plan?
+8. When should the testing process be concluded?
+9. What is RTM (Requirement Traceability Matrix)?
+10. Why is Software Testing important in the development lifecycle?
+11. Describe the Bug Life Cycle.
+12. What is BRD (Business Requirement Document)?
+13. Differentiate between a Blocker bug and a Critical bug. Provide examples.
+14. What is a Deferred Bug?
+15. How do Test Management Tools differ from Defect Management Tools?
+16. List the top 5 high-level test scenarios for a search engine.
+17. What are Negative Test Cases?
+18. Write 3 negative test cases for a credit card application form.
+19. What types of defects are commonly identified in a software project or application?
+20. What do you understand about the Agile Methodology?
+21. What are the key fields in a Test Case document?
+22. What is the difference between Smoke Testing and Sanity Testing?
+23. Define Unit Testing. Who performs it and what does it focus on?
+24. Explain the various Black Box Testing techniques.
+25. List the top 5 high-level test scenarios for a new laptop launch
+26. What are the different types of Performance Testing?
+27. What is Ad-hoc Testing?
+28. How would you test the video quality of a mobile or web video application?
+29. Write three negative test cases for the Bluetooth feature of a mobile phone.
